@@ -1,0 +1,5 @@
+{
+  "name": "EcoLettura Bollette",
+  "description": "Analizzatore intelligente di bollette della luce basato su AI. Carica il tuo PDF per ottenere un'analisi dettagliata dei consumi e dei costi.",
+  "requestFramePermissions": []
+}
